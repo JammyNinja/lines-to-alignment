@@ -1310,3 +1310,17 @@ nav { flex-direction: column; align-items: flex-end; gap: 0.9rem; flex: 1 1 auto
 
 /* FAQ inline link */
 .faq-link { color: var(--moss); cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+
+/* Testimonials: two columns, foldable */
+.testi-two { grid-template-columns: 1fr 1fr; max-width: 1100px; align-items: start; }
+.tcard-body { position: relative; max-height: 11.5rem; overflow: hidden; transition: max-height 0.4s ease; }
+.tcard-body::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 4rem; background: linear-gradient(rgba(0,0,0,0), var(--cream)); pointer-events: none; transition: opacity 0.3s; }
+.tcard:hover .tcard-body::after { background: linear-gradient(rgba(0,0,0,0), var(--mist)); }
+.tcard.open .tcard-body { max-height: 200rem; }
+.tcard.open .tcard-body::after { opacity: 0; }
+.tcard-body p:last-child { margin-bottom: 0; }
+.tcard-toggle { background: none; border: none; padding: 0; margin: 1rem 0 1.8rem; font-family: 'Jost', sans-serif; font-size: 0.85rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--moss); cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+.tcard-toggle:hover { color: var(--forest); }
+@media (max-width: 900px) {
+  .testi-two { grid-template-columns: 1fr; }
+}
