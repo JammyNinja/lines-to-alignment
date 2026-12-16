@@ -145,6 +145,21 @@ nav {
 }
 .nav-login-link:hover { background: var(--forest); color: var(--cream); }
 .nav-menu .nav-login-btn { display: none; }
+/* "Try the App": the demo with sample data. A plain link beside Client Login on desktop, under it in the phone menu. */
+.nav-demo-link {
+  font-family: 'Jost', sans-serif;
+  font-size: 0.7rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  font-weight: 500;
+  color: var(--forest);
+  text-decoration: none;
+  white-space: nowrap;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s;
+}
+.nav-demo-link:hover { border-bottom-color: var(--forest); }
+.nav-menu .nav-demo-btn { display: none; }
 
 .nav-links li { position: relative; }
 .nav-links li::before {
@@ -1266,6 +1281,8 @@ nav { flex-direction: column; align-items: flex-end; gap: 0.9rem; flex: 1 1 auto
   .nav-book-btn { margin-top: 1.2rem; padding: 1rem; width: 100%; }
   .nav-menu .nav-login-btn { display: block; margin-top: 1.2rem; padding: calc(1rem - 1px); text-align: center; }
   .nav-login-link { display: none; }
+  .nav-demo-link { display: none; }
+  .nav-menu .nav-demo-btn { display: block; margin-top: 0.9rem; text-align: center; font-family: 'Jost', sans-serif; font-size: 0.78rem; letter-spacing: 0.13em; text-transform: uppercase; font-weight: 500; color: var(--forest); text-decoration: underline; text-underline-offset: 4px; }
   .nav-login-btn + .nav-book-btn { margin-top: 0.6rem; }
 }
 
